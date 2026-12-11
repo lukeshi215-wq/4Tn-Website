@@ -1,0 +1,6 @@
+dist/
+node_modules/
+dir
+index-standalone.html
+npm
+opencode
